@@ -2,12 +2,35 @@
 
 ### Memory Technologies
 
+Here lets focus on increasing the performance and what we have been attempting to do is to execute as many
+instruction as possible in as few cycles as possible. 
+
+So all this puts great demand on memory because we need to fetch in simple pipeline case one instruction per cycle and if
+we go for ILP then we have to go for multiple instructions to fetch per cycle so that is the
+requirement of instruction fetching which is put on the memory; at the same time we
+also have requirement of data transfer for instruction which accesses memory like load
+and store.
+
+So far we have assumed that memory is flat that means we have simply an array of
+words; we give an address we can get the word or you can give an address and data you
+can write the word.
+
+But with the given memory technology if memory is organized in this
+particular manner it cannot meet the demands of performance which is placed on it by the
+processor.
+
+So we need to have a more complex structure which is called memory
+hierarchy.
+
 ![ca1](https://github.com/Sameekshapu/L27_CA/assets/109358747/1e2932bc-b547-4d70-aa41-0aeaee7abc45)
 
 There is one category which is solid state semiconductor memory.
+
 Here there are no moving parts involved whereas you have magnetic memory which we find in
 floppy disk drive and hard disk drive there are moving media for optical memory as CD
-or DVD these are also moving. In these the difference is in terms of the way information
+or DVD these are also moving. 
+
+In these the difference is in terms of the way information
 is getting stored; here information is in magnetic form so let us say on a on a on a surface
 of a storing medium there region which gets magnetized with one polarity or the other
 polarity and that distinguishes 1 or 0. 
